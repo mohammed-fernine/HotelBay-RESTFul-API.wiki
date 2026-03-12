@@ -1,1 +1,1 @@
-_# Welcome to the HotelBay-RESTFul-API wiki!_
+**# Welcome to the HotelBay-RESTFul-API wiki!_**
