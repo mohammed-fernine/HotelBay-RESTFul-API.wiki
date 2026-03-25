@@ -86,13 +86,20 @@
 <li>Process refund</li>
 </ul>
 
-<h2>8️⃣ Reviews and Ratings</h2>
-<p><strong>Description:</strong> These scenarios allow users to evaluate hotels.</p>
+<h2>8️⃣ Reviews</h2>
+<p><strong>Description:</strong> Manage hotel reviews.</p>
 <ul>
-<li>Add review</li>
-<li>Add rating</li>
-<li>Update review</li>
-<li>View hotel reviews and ratings</li>
+  <li>Add a review</li>
+  <li>Update a review</li>
+  <li>View hotel reviews</li>
+</ul>
+
+<h2>9️⃣ Ratings</h2>
+<p><strong>Description:</strong> Submit and view hotel ratings.</p>
+<ul>
+  <li>Add a rating</li>
+  <li>Update a rating</li>
+  <li>View average rating</li>
 </ul>
 
 
