@@ -1,9 +1,5 @@
 <div style="font-family: sans-serif; max-width: 800px; line-height: 1.6; color: #333;">
 
-  <h2 style="color: #2c3e50; border-bottom: 2px solid #27ae60; padding-bottom: 10px;">
-    Feature: Guest Reviews Management
-  </h2>
-  
   <p style="background-color: #f8f9fa; padding: 15px; border-left: 5px solid #27ae60; font-style: italic;">
     <strong>Description:</strong> This feature enables guests to share textual feedback about their stay, allowing future users to read about others' experiences.
   </p>
