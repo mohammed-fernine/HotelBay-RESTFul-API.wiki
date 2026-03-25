@@ -1,1 +1,0 @@
-[Payment Management](https://github.com/mohammed-fernine/HotelBay-RESTFul-API/wiki#6%EF%B8%8F%E2%83%A3-payment-management)
