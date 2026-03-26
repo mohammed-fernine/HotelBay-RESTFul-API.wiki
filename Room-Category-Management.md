@@ -1,4 +1,6 @@
-Scenario: Create room category
+Feature: Room Category Management
+
+  Scenario: Create room category
     Given an administrator is authenticated
     When the administrator creates a new room category such as "Single" or "Suite"
     Then the system should store the new category
