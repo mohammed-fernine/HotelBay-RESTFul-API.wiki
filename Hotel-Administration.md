@@ -1,23 +1,24 @@
-
 Feature: Hotel Administration 
 
  Scenario: Create hotel  
 
    Given an administrator is authenticated 
 
-   When the administrator submits a request to create a new hotel with name, description, location, and contact information 
+      When the administrator submits a request to create a new hotel with name, description, location, and contact information 
 
    Then the system should store the hotel information And the system should return the created hotel details 
 
   
 
-    Scenario: Update hotel information
+   
 
-    Given a hotel already exists in the system 
+Scenario: Update hotel information 
 
-    When the administrator updates the hotel description or contact information 
+  Given a hotel already exists in the system 
 
-    Then the system should save the updated hotel information 
+  When the administrator updates the hotel description or contact information 
+
+  Then the system should save the updated hotel information 
 
   
 
