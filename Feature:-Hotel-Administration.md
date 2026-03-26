@@ -1,3 +1,6 @@
+
+Feature: Hotel Administration   
+
 Scenario: Create hotel
     Given an administrator is authenticated
     When the administrator submits a request to create a new hotel with name, description, location, and contact information
