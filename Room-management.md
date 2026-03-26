@@ -1,4 +1,6 @@
- Scenario: Create room
+ Feature: Room Management
+
+  Scenario: Create room
     Given a hotel exists in the system
     When an administrator adds a new room with identifier, type, capacity, and price
     Then the system should store the room information
@@ -24,5 +26,3 @@
     Given a room exists in the system
     When a user requests the room details
     Then the system should return the room type, capacity, price, and description
- 
-worked on this scenario frank opoku gyamfi
