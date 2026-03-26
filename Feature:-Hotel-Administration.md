@@ -1,14 +1,11 @@
 
-Feature: Hotel Administration   
+Feature : Hotel Administration
 
-Scenario: Create hotel
-    Given an administrator is authenticated
+  Scenario: Create hotel Given an administrator is authenticated
     When the administrator submits a request to create a new hotel with name, description, location, and contact information
-    Then the system should store the hotel information
-    And the system should return the created hotel details
+    Then the system should store the hotel information And the system should return the created hotel details
 
-  Scenario: Update hotel information
-    Given a hotel already exists in the system
+  Scenario: Update hotel information Ggit push -u origin feature/your-featureven a hotel already exists in the system
     When the administrator updates the hotel description or contact information
     Then the system should save the updated hotel information
 
@@ -20,8 +17,7 @@ Scenario: Create hotel
   Scenario: Deactivate hotel
     Given a hotel exists and is active
     When the administrator deactivates the hotel
-    Then the hotel should become unavailable for new reservations
-    And existing reservations should remain valid
+    Then the hotel should become unavailable for new reservations And existing reservations should remain valid
 
   Scenario: Consult hotel details
     Given a hotel exists in the system
@@ -32,7 +28,3 @@ Scenario: Create hotel
     Given multiple hotels exist in the system
     When a user requests the list of hotels
     Then the system should return all registered hotels
-
-# Scenario Assignment
-
-Frank Opoku Gyamfi  student id:66737
