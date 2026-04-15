@@ -1,6 +1,6 @@
-Feature: Hotel Administration 
+  Feature: Hotel Administration 
 
- Scenario: Create hotel 
+   Scenario: Create hotel 
 
   Given an administrator is authenticated 
 
@@ -48,7 +48,7 @@ Scenario: Update hotel information
 
   
 
-Scenario: Consult hotel details 
+    Scenario: Consult hotel details 
 
     Given a hotel exists in the system 
 
