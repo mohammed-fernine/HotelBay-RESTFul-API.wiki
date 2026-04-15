@@ -1,47 +1,50 @@
-   Feature: Room Category Management 
+   <div style="font-family: sans-serif; max-width: 800px; line-height: 1.6; color: #333;">
 
-  
+  <p style="background-color: #fff9f4; padding: 15px; border-left: 5px solid #e67e22; font-style: italic;">
+    <strong>Feature: Room Category Management</strong><br>
+    These scenarios allow administrators to define and manage different types of rooms (e.g., Deluxe, Suite) available across the hotel network.
+  </p>
 
-  Scenario: Create room category 
+  <hr style="border: 0; height: 1px; background: #eee; margin: 20px 0;">
 
-    Given an administrator is authenticated 
+  <details style="margin-bottom: 15px; border: 1px solid #fcefe3; padding: 10px; border-radius: 5px;">
+    <summary style="color: #d35400; font-weight: bold; cursor: pointer;">Scenario: Create room category</summary>
+    <ul style="list-style-type: none; padding-left: 20px; margin-top: 10px;">
+      <li><strong>Given</strong> an administrator is authenticated.</li>
+      <li><strong>When</strong> the administrator calls <code style="background: #fdf2e9; padding: 2px 5px;">POST /room-categories</code> with a name like "Single" or "Suite".</li>
+      <li><strong>Then</strong> the system should store the new category.</li>
+      <li><strong>And</strong> the response status code should be <strong>201 Created</strong>.</li>
+    </ul>
+  </details>
 
-    When the administrator creates a new room category such as "Single" or "Suite" 
+  <details style="margin-bottom: 15px; border: 1px solid #fcefe3; padding: 10px; border-radius: 5px;">
+    <summary style="color: #d35400; font-weight: bold; cursor: pointer;">Scenario: Update room category</summary>
+    <ul style="list-style-type: none; padding-left: 20px; margin-top: 10px;">
+      <li><strong>Given</strong> a room category exists in the system.</li>
+      <li><strong>When</strong> the administrator calls <code style="background: #fdf2e9; padding: 2px 5px;">PUT /room-categories/{id}</code> with an updated name or description.</li>
+      <li><strong>Then</strong> the system should save the updated category information.</li>
+      <li><strong>And</strong> the response status code should be <strong>200 OK</strong>.</li>
+    </ul>
+  </details>
 
-    Then the system should store the new category 
+  <details style="margin-bottom: 15px; border: 1px solid #fcefe3; padding: 10px; border-radius: 5px;">
+    <summary style="color: #d35400; font-weight: bold; cursor: pointer;">Scenario: Delete room category</summary>
+    <ul style="list-style-type: none; padding-left: 20px; margin-top: 10px;">
+      <li><strong>Given</strong> a room category exists.</li>
+      <li><strong>When</strong> the administrator calls <code style="background: #fdf2e9; padding: 2px 5px;">DELETE /room-categories/{id}</code>.</li>
+      <li><strong>Then</strong> the category should be removed from the system.</li>
+      <li><strong>And</strong> historical reservation information should remain unaffected.</li>
+    </ul>
+  </details>
 
-  
+  <details style="margin-bottom: 15px; border: 1px solid #fcefe3; padding: 10px; border-radius: 5px;">
+    <summary style="color: #d35400; font-weight: bold; cursor: pointer;">Scenario: List room categories</summary>
+    <ul style="list-style-type: none; padding-left: 20px; margin-top: 10px;">
+      <li><strong>Given</strong> several room categories exist in the system.</li>
+      <li><strong>When</strong> a user calls <code style="background: #fdf2e9; padding: 2px 5px;">GET /room-categories</code>.</li>
+      <li><strong>Then</strong> the system should return all available room categories.</li>
+      <li><strong>And</strong> the response status code should be <strong>200 OK</strong>.</li>
+    </ul>
+  </details>
 
-  Scenario: Update room category 
-
-    Given a room category exists in the system 
-
-    When the administrator updates the category name or description 
-
-    Then the system should save the updated category information 
-
-  
-
-  Scenario: Delete room category 
-
-    Given a room category exists 
-
-    When the administrator deletes the category 
-
-    Then the category should be removed from the system 
-
-    And historical reservation information should remain unaffected 
-
-  
-
-  Scenario: List room categories 
-
-    Given several room categories exist in the system 
-
-    When a user requests the list of room categories 
-
-    Then the system should return all available room categories 
-
- 
-
- 
+</div>
