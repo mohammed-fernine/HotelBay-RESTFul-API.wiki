@@ -22,34 +22,41 @@
     </tr>
 </table>
 <h2>Identified Scenarios</h2>
+
+<hr>
+
 <h2>1️⃣ Hotel Administration</h2>
 <p><strong>Description:</strong> These scenarios allow administrators to manage hotels.</p>
 <ul>
-<li>Create hotel</li>
-<li>Update hotel information</li>
-<li>Activate hotel</li>
-<li>Deactivate hotel</li>
-<li>Consult hotel details</li>
-<li>List all hotels</li>
+  <li>Create hotel</li>
+  <li>Update hotel information</li>
+  <li>Activate hotel</li>
+  <li>Deactivate hotel</li>
+  <li>Consult hotel details</li>
+  <li>List all hotels</li>
 </ul>
+
+<hr>
 
 <h2>2️⃣ Room Management</h2>
 <p><strong>Description:</strong> These scenarios allow administrators to manage rooms within hotels.</p>
 <ul>
-<li>Create room</li>
-<li>Update room</li>
-<li>Delete room</li>
-<li>Search rooms</li>
-<li>View room details</li>
+  <li>Create room</li>
+  <li>Update room</li>
+  <li>Delete room</li>
+  <li>Search rooms</li>
+  <li>View room details</li>
 </ul>
+
+<hr>
 
 <h2>3️⃣ Room Category Management</h2>
 <p><strong>Description:</strong> These scenarios allow administrators to manage room categories.</p>
 <ul>
-<li>Create room category</li>
-<li>Update room category</li>
-<li>Delete room category</li>
-<li>List room categories</li>
+  <li>Create room category</li>
+  <li>Update room category</li>
+  <li>Delete room category</li>
+  <li>List room categories</li>
 </ul>
 
 <h2>4️⃣ Booking Management</h2>
