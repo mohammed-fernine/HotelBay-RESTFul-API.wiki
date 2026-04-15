@@ -1,4 +1,4 @@
-  Feature: Hotel Administration 
+   Feature: Hotel Administration 
 
    Scenario: Create hotel 
 
